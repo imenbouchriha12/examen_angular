@@ -1,0 +1,26 @@
+<div class="menu-container">
+  <div class="card">
+    <h2>{{ menu.title }}</h2>
+    <img [src]="menu.image" class="menu-image" />
+    <p>Entrée: {{ menu.description }}</p>
+
+    <div *ngIf="menu.mark > 0">Note: {{ menu.mark  | stars  }}</div>
+    <div *ngIf="menu.mark === 0">Aucune note attribuée</div>
+
+   <div class="actions">
+  <input type="text" 
+         placeholder="Note (1-5)" 
+         [(ngModel)]="inputNote" 
+         name="note" 
+         required
+         pattern="[1-5]" 
+         #noteInput="ngModel" />
+  <button type="button" (click)="onRate()">Noter</button>
+
+  <!-- Message d'erreur -->
+  <div *ngIf="noteInput.invalid && noteInput.touched" style="color:red; margin-top:0.5rem;">
+    Veuillez saisir une note valide entre 1 et 5
+  </div>
+</div>
+  </div>
+</div>

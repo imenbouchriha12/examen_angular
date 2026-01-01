@@ -1,0 +1,13 @@
+<div class="menu-container" >
+  <div class="card" *ngFor="let menu of approvedMenus" appHighlight>
+    <h2 appHighlight>{{ menu.title | uppercaseFirst}}</h2>
+    <img [src]="menu.image"  class="menu-image" />
+    
+    <div class="actions">
+      <a [routerLink]="['/details', menu.id]">Détails</a>
+      <button *ngIf="showReserveButton" (click)="onReserve(menu)">Réserver</button>
+       <button (click)="onDelete(menu)">Supprimer</button>
+
+    </div>
+  </div>
+</div>

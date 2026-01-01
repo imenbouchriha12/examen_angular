@@ -1,0 +1,44 @@
+<h1>Menu à proposer</h1>
+
+<form #f="ngForm"  (ngSubmit)="addMenu()">
+
+  <!-- TITRE -->
+  <label>Titre</label>
+  <input [(ngModel)]="menu.title" name="title" required #title="ngModel" />
+
+  <div *ngIf="title.invalid && title.touched" style="color:red">
+    Le titre est obligatoire
+  </div>
+
+  <br />
+
+  <!-- DESCRIPTION -->
+  <label>Description</label>
+  <input [(ngModel)]="menu.description" name="description" required minlength="10" #description="ngModel" />
+
+  <div *ngIf="description.touched && description.errors" style="color:red">
+    <div *ngIf="description.errors['required']">
+      La description est obligatoire
+    </div>
+    <div *ngIf="description.errors['minlength']">
+      Il faut saisir au moins 10 caractères
+    </div>
+  </div>
+
+  <br />
+
+  <!-- ajouter une iamge -->
+  <label>Image</label>
+  <input type="file" accept="image/*" (change)="onImageSelected($event)" required />
+  <div *ngIf="imageError" style="color:red">
+    Veuillez sélectionner une image
+  </div>
+  <!-- BOUTON -->
+  <button type="submit" [disabled]="f.invalid">
+    Ajouter
+  </button>
+
+</form>
+
+
+                   <!-- UN Autre exemple avec les Validators -->

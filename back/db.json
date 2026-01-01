@@ -1,0 +1,56 @@
+{
+  "menu": [
+    {
+      "id": "1",
+      "title": "abcd",
+      "image": "img1.jpg",
+      "description": "azertyuikjhgfd",
+      "mark": 4,
+      "approved": true,
+      "reservations": [
+        1,
+        2,
+        3,
+        1
+      ]
+    },
+    {
+      "id": "1",
+      "title": "efgh",
+      "image": "img2.jpg",
+      "description": "azertyuikjhgfdjhj",
+      "mark": 3,
+      "approved": true,
+      "reservations": [
+        4,
+        5,
+        6,
+        1
+      ]
+    },
+    {
+      "id": "b412",
+      "title": "fgjkhgf",
+      "description": "dfghjklmkjhgfdsfg",
+      "image": "img3.jpg",
+      "mark": 0,
+      "approved": true,
+      "reservations": []
+    },
+    {
+      "id": "87ef",
+      "title": "fghjklmlkjh",
+      "description": "dfghj;:lkjhgfdf",
+      "mark": 0,
+      "approved": false,
+      "reservations": []
+    },
+    {
+      "id": "3934",
+      "title": "ssssssssss",
+      "description": "sssssssssssssss",
+      "mark": 0,
+      "approved": false
+    }
+  ]
+}
